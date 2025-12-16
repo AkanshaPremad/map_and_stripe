@@ -19,7 +19,7 @@ class StripePaymentController extends Controller
         $redirectUrl = route('stripe.checkout.success'). '? session_id={CHECKOUT_SESSION_ID}';
 
         $response = $stripe->checkout->sessions->create([
-            'success_url' => $redirectUrl,
+            'success_url' =>  $redirectUrl,
             // 'customers_email' => auth()->user()->email,
             'customer_email' => 'akansha@gmail.com',
             'payment_method_types' => ['link','card'],
